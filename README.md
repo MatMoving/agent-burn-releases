@@ -15,6 +15,7 @@
 Agent Burn lit l'usage de vos outils de code IA **sur votre PC** et vous montre :
 
 - 💸 **Combien vous consommez**, en équivalent API (aux tarifs publics) : par jour, semaine ou mois, par outil et par modèle.
+- 🌈 **Quel modèle vous utilisez le plus** : les barres de dépense sont découpées par modèle, une couleur par modèle (Opus, Sonnet, Haiku, Fable…).
 - 📉 **Vos limites d'abonnement en direct** (session de 5 h, limite hebdomadaire et **quota Fable** pour Claude ; session et semaine pour Codex ; quotas par modèle pour Antigravity), avec :
   - le pourcentage restant,
   - une **ligne de rythme régulier à ne pas dépasser**,
@@ -25,6 +26,7 @@ Agent Burn lit l'usage de vos outils de code IA **sur votre PC** et vous montre 
 - 🧭 **Une vue d'ensemble** avec une carte par abonnement, la dépense du jour comparée à la veille, la répartition par outil et le détail par modèle.
 - 💎 **La valeur de votre abonnement** : ce que votre usage coûterait à l'API, comparé au prix de votre forfait.
 - 🎨 **Thème clair, sombre ou automatique**, couleur d'accent au choix, outils masquables, intervalle d'actualisation réglable, notifications optionnelles avec seuil au choix, fenêtre dont la taille et la position sont mémorisées.
+- ✨ **Une interface animée** (chiffres qui défilent, anneaux et courbes qui se tracent), avec un réglage pour réduire les animations.
 - ⌨️ **Raccourcis clavier**, copie des dépenses au format CSV, et un bouton « Copier le diagnostic » pour demander de l'aide.
 - 🔄 **Actualisation automatique** toutes les 2 minutes, et des mises à jour intégrées : un bouton « Rechercher une mise à jour » dans l'application.
 
